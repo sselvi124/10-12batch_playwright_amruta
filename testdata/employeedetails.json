@@ -1,0 +1,15 @@
+{
+    "dashboardAssertURL":"https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
+    "employeeListAssert":"https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
+    "personalDetailsAssert":"https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/189",
+    "firstname":"kamesh",
+    "lastname":"RJM",
+    "firstnamejane":"Jane",
+    "lastnameunique":"jo1",
+    "PersonalDetailspage":"Personal Details",
+    "updatefirstname":"Janet",
+    "viewjobtitlelist":"https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewJobTitleList",
+    "leaveTypeListAssert":"https://opensource-demo.orangehrmlive.com/web/index.php/leave/leaveTypeList",
+    "adduniqueleavename":"Study Leave32",
+    "jobtitle":"QA Engineer2"
+}
