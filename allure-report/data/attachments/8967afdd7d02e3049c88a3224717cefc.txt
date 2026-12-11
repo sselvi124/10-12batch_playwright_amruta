@@ -1,3 +1,0 @@
-https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee
-we are not in viewPersonalDetails page
-https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
